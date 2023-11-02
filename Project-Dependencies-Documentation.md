@@ -11,6 +11,14 @@ Description : axios est une bibliothèque populaire pour effectuer des requêtes
 # babel 
 Description : Babel est un transpileur JavaScript qui permet de convertir du code ECMAScript récent en une version compatible avec les navigateurs et les environnements d'exécution plus anciens. Il est souvent utilisé dans les projets React pour prendre en charge les fonctionnalités modernes du langage.
 
+
+# Nodemon
+Nodemon is a utility for Node.js that simplifies the development workflow by automatically monitoring and restarting your Node.js applications when code changes are detected. It's commonly used during development to save time and effort, as developers don't need to manually stop and restart the application each time they make code modifications. Nodemon enhances the development experience by enabling a "watch" mode, where it monitors files and automatically relaunches the Node.js application, making it easier to test and debug code in real-time.
+
+
+# nodemailer
+Node.js nodemailer is a popular library for sending email messages from Node.js applications. It simplifies the process of sending email by providing an easy-to-use and customizable API for various email transport methods, such as SMTP, sendmail, or Amazon SES. With nodemailer, you can compose and send emails with text and HTML content, attachments, and other email-related features. It is commonly used in web applications, servers, and other Node.js projects to automate email notifications, verifications, and communication.
+
 # js-cookie 
 Description : js-cookie est une bibliothèque qui facilite la gestion des cookies dans les applications JavaScript. Elle fournit des méthodes simples pour créer, lire, mettre à jour et supprimer des cookies dans le navigateur.
 
