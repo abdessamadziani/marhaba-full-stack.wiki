@@ -1,7 +1,7 @@
-# Register :
-### Le composant Register est responsable de l'affichage et de la gestion de la page d'inscription. Il peut contenir des champs de formulaire pour collecter les informations nécessaires à la création d'un nouveau compte utilisateur. Ce composant peut également gérer la validation des données saisies par l'utilisateur et l'envoi des informations d'inscription au serveur.
+# Signup :
+ Le composant Register est responsable de l'affichage et de la gestion de la page d'inscription. Il peut contenir des champs de formulaire pour collecter les informations nécessaires à la création d'un nouveau compte utilisateur. Ce composant peut également gérer la validation des données saisies par l'utilisateur et l'envoi des informations d'inscription au serveur.
 
-# Login :
+# Signin :
 Le composant Login est responsable de l'affichage et de la gestion de la page de connexion. Il affiche généralement des champs de formulaire pour que l'utilisateur saisisse ses identifiants (par exemple, nom d'utilisateur et mot de passe) et gère la soumission de ces informations au serveur pour l'authentification. Ce composant peut également gérer la validation des données saisies par l'utilisateur.
 
 # ForgetPassword :
@@ -14,7 +14,7 @@ Le composant Login est responsable de l'affichage et de la gestion de la page de
 
 # Menu :
 
- Le composant Navbar est responsable de l'affichage et de la gestion de la barre de navigation de l'application. Il peut contenir des liens ou des boutons pour naviguer entre les différentes pages ou fonctionnalités de l'application. Ce composant est généralement affiché en haut de chaque page et permet à l'utilisateur de se déplacer facilement dans l'application.
+ Le composant Menu est responsable de l'affichage et de la gestion de la barre de navigation de l'application. Il peut contenir des liens ou des boutons pour naviguer entre les différentes pages ou fonctionnalités de l'application. Ce composant est généralement affiché en haut de chaque page et permet à l'utilisateur de se déplacer facilement dans l'application.
 
 # Dashboard :
 
